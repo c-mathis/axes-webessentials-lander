@@ -1,0 +1,4 @@
+# Redirects for Cloudflare Pages
+/landing.html / 301
+/home / 301
+/* /index.html 200

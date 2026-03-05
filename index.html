@@ -1,0 +1,1160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Essentials Retainer | Axes Agency</title>
+  <meta name="description"
+    content="You don't need a redesign. You need operational web support. Consistent updates, clean execution, no drama. $2,500/mo flat rate, pause or cancel anytime.">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Is your website helping or quietly hurting?">
+  <meta property="og:description"
+    content="You don't need a redesign. You need operational web support. Consistent updates, clean execution, no drama.">
+  <meta property="og:image" content="/og-image.png">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Is your website helping or quietly hurting?">
+  <meta name="twitter:description"
+    content="You don't need a redesign. You need operational web support. Consistent updates, clean execution, no drama.">
+  <meta name="twitter:image" content="/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png"
+    href="https://cdn.prod.website-files.com/65a004a54b59d8a9d225aeae/65cf99d5e5eadd576075152d_AXES_FAVICON_32px.png">
+  <link rel="apple-touch-icon"
+    href="https://cdn.prod.website-files.com/65a004a54b59d8a9d225aeae/65a2dfead84d81bc488616fc_Artboard%201.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --dark: #191919;
+      --light: #f6f6f6;
+      --light-grey: #f1f0f0;
+      --dark-grey: #3a3a3a;
+      --h1: 5rem;
+      --h2: 4rem;
+      --h3: 2.5rem;
+      --h4: 1.5rem;
+      --h5: 0.875rem;
+      --paragraph: 1rem;
+      --paragraph-l: 1.125rem;
+      --paragraph-xl: 1.5rem;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--dark);
+      background-color: var(--light);
+      font-size: var(--paragraph);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 80%;
+      max-width: 1440px;
+      margin: 0 auto;
+    }
+
+    /* Typography */
+    .caption {
+      font-size: var(--h5);
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: var(--dark);
+      font-weight: 500;
+      margin-bottom: 1rem;
+    }
+
+    .caption.muted {
+      color: var(--dark-grey);
+    }
+
+    h1 {
+      font-size: clamp(2.5rem, 8vw, 5.5rem);
+      font-weight: 700;
+      letter-spacing: -3px;
+      line-height: 1.05;
+    }
+
+    h2 {
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      font-weight: 700;
+      letter-spacing: -2px;
+      line-height: 1.1;
+    }
+
+    h3 {
+      font-size: clamp(1.25rem, 3vw, 1.875rem);
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      line-height: 1.2;
+    }
+
+    .paragraph-body {
+      font-size: var(--paragraph-xl);
+      font-weight: 300;
+      line-height: 1.6;
+      max-width: 700px;
+    }
+
+    /* Navigation */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: var(--light);
+      padding: 1.5rem 0;
+    }
+
+    .navbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo img {
+      width: 64px;
+      height: 64px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .nav-link {
+      color: var(--dark);
+      text-decoration: none;
+      font-size: var(--paragraph);
+      font-weight: 600;
+      transition: color 0.2s;
+    }
+
+    .nav-link:hover {
+      color: var(--dark-grey);
+    }
+
+    .nav-link.cta {
+      background-color: var(--dark);
+      color: var(--light);
+      padding: 0.75rem 1.5rem;
+    }
+
+    .nav-link.cta:hover {
+      background-color: var(--dark-grey);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      padding: 1rem 2rem;
+      font-size: var(--paragraph-l);
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .btn-primary {
+      background-color: var(--dark);
+      color: var(--light);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--dark-grey);
+    }
+
+    .btn-link {
+      color: var(--dark);
+      text-decoration: underline;
+    }
+
+    .btn-link:hover {
+      color: var(--dark-grey);
+    }
+
+    /* Sections */
+    .section {
+      padding: 8rem 0;
+    }
+
+    .section-light {
+      background-color: var(--light);
+    }
+
+    .section-white {
+      background-color: white;
+    }
+
+    .section-dark {
+      background-color: var(--dark);
+      color: var(--light);
+    }
+
+    /* Hero */
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 5rem 0;
+      background-image: url('hero-bg-pdf-section1.svg');
+      background-size: cover;
+      background-position: left center;
+      background-repeat: no-repeat;
+    }
+
+    .hero-content {
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background-color: var(--dark);
+      color: var(--light);
+      padding: 0.5rem 1rem;
+      font-size: var(--h5);
+      font-weight: 600;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 {
+      margin-bottom: 2rem;
+    }
+
+    .hero h1 .muted {
+      color: var(--dark-grey);
+    }
+
+    .hero-subhead {
+      font-size: var(--paragraph-xl);
+      font-weight: 400;
+      margin-bottom: 3rem;
+      line-height: 1.5;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 3rem;
+    }
+
+    .hero-badges {
+      display: flex;
+      gap: 2rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      color: var(--dark-grey);
+      font-size: var(--h5);
+    }
+
+    .hero-badges span {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .hero-badges svg {
+      color: var(--dark);
+    }
+
+    /* Benefits grid */
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .benefit-card {
+      padding: 2rem;
+    }
+
+    .benefit-icon {
+      width: 4rem;
+      height: 4rem;
+      background-color: var(--dark);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .benefit-icon svg {
+      width: 2rem;
+      height: 2rem;
+      color: var(--light);
+    }
+
+    .benefit-card h3 {
+      margin-bottom: 1rem;
+      font-size: var(--h4);
+    }
+
+    .benefit-card p {
+      font-weight: 300;
+      color: var(--dark-grey);
+      line-height: 1.6;
+    }
+
+    /* Steps */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 3rem;
+    }
+
+    .step {
+      position: relative;
+      padding: 2.5rem;
+    }
+
+    .step-number {
+      font-size: 7.5rem;
+      font-weight: 700;
+      color: #e8e8e8;
+      line-height: 1;
+      margin-bottom: 1rem;
+    }
+
+    .step h3 {
+      margin-bottom: 1rem;
+    }
+
+    .step p {
+      font-weight: 300;
+      color: var(--dark-grey);
+      line-height: 1.7;
+      margin-bottom: 1.5rem;
+    }
+
+    .step-list {
+      list-style: none;
+    }
+
+    .step-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+      font-weight: 300;
+    }
+
+    .step-list li span {
+      color: var(--dark);
+    }
+
+    /* What's Included */
+    .included-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 4rem;
+    }
+
+    .included-column h3 {
+      margin-bottom: 2rem;
+    }
+
+    .included-list {
+      list-style: none;
+    }
+
+    .included-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .included-list svg {
+      flex-shrink: 0;
+      margin-top: 0.25rem;
+    }
+
+    .included-list .item-title {
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .included-list .item-desc {
+      font-size: var(--h5);
+      font-weight: 300;
+      color: var(--dark-grey);
+    }
+
+    /* Pricing */
+    .pricing-card {
+      background-color: var(--dark);
+      color: var(--light);
+      padding: 3rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .pricing-card h3 {
+      font-size: var(--h3);
+      margin-bottom: 1rem;
+    }
+
+    .pricing-amount {
+      display: flex;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .pricing-amount .amount {
+      font-size: clamp(3rem, 8vw, 4rem);
+      font-weight: 700;
+      letter-spacing: -2px;
+    }
+
+    .pricing-amount .period {
+      font-size: var(--paragraph-xl);
+      font-weight: 300;
+    }
+
+    .pricing-description {
+      font-size: var(--h4);
+      font-weight: 300;
+      margin-bottom: 2rem;
+    }
+
+    .pricing-features {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .pricing-feature {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-weight: 300;
+    }
+
+    .pricing-cta {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background-color: var(--light);
+      color: var(--dark);
+      padding: 1.25rem 2rem;
+      font-size: var(--paragraph-l);
+      font-weight: 600;
+      text-decoration: none;
+      transition: background-color 0.2s;
+    }
+
+    .pricing-cta:hover {
+      background-color: var(--light-grey);
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      padding: 2rem 0;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    .faq-item:first-child {
+      border-top: 1px solid #e0e0e0;
+    }
+
+    .faq-question {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      font-size: var(--h4);
+      font-weight: 500;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'Inter', sans-serif;
+      color: var(--dark);
+    }
+
+    .faq-question span:first-child {
+      flex: 1;
+      padding-right: 2rem;
+    }
+
+    .faq-icon {
+      font-size: 1.5rem;
+      transition: transform 0.2s;
+    }
+
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-answer {
+      display: none;
+      padding-top: 1.5rem;
+    }
+
+    .faq-item.open .faq-answer {
+      display: block;
+    }
+
+    .faq-answer p {
+      font-size: var(--paragraph-l);
+      font-weight: 300;
+      color: var(--dark-grey);
+      line-height: 1.7;
+    }
+
+    /* Final CTA */
+    .final-cta {
+      text-align: center;
+    }
+
+    .final-cta h2 {
+      margin-bottom: 1.5rem;
+    }
+
+    .final-cta .paragraph-body {
+      margin: 0 auto 3rem;
+    }
+
+    .final-cta .cta-buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    /* Footer */
+    .footer {
+      background-color: var(--dark);
+      color: var(--light);
+      padding: 5rem 0 3rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 4rem;
+    }
+
+    .footer-brand h2 {
+      font-size: var(--h4);
+      margin-bottom: 1rem;
+    }
+
+    .footer-brand p {
+      font-weight: 300;
+      color: #888;
+    }
+
+    .footer-col h4 {
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .footer-col a {
+      display: block;
+      color: #888;
+      text-decoration: none;
+      font-weight: 300;
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-col a:hover {
+      color: var(--light);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #333;
+      padding-top: 2rem;
+      font-size: var(--h5);
+      color: #666;
+    }
+
+    /* Responsive */
+    @media (max-width: 991px) {
+
+      .benefits-grid,
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .included-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+
+      .pricing-features {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .section {
+        padding: 5rem 0;
+      }
+
+      .container {
+        width: 90%;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .pricing-card {
+        padding: 2rem;
+      }
+
+      .hero-badges {
+        flex-direction: column;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="https://www.axesagency.com" class="logo">
+        <img
+          src="https://cdn.prod.website-files.com/65a004a54b59d8a9d225aeae/65a2e0b454fed3eb89dc785d_Axes_Logo_Black.svg"
+          alt="Axes Agency" width="100">
+      </a>
+      <div class="nav-links">
+        <a href="#how-it-works" class="nav-link">How it works</a>
+        <a href="#benefits" class="nav-link">Benefits</a>
+        <a href="#pricing" class="nav-link">Pricing</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="/signup" class="nav-link cta">Book a Call</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero section-light">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">Web Essentials Retainer</div>
+        <h1>Is your website <span class="muted">helping</span> or <span class="muted">quietly hurting?</span></h1>
+        <p class="hero-subhead">You don't need a redesign. You need operational web support.<br>Consistent updates.
+          Clean execution. No drama.</p>
+        <div class="hero-ctas">
+          <a href="/signup" class="btn btn-primary">Book an Intro Call</a>
+          <a href="#how-it-works" class="btn btn-link">See How It Works</a>
+        </div>
+        <div class="hero-badges">
+          <span>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd"
+                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                clip-rule="evenodd" />
+            </svg>
+            No contracts
+          </span>
+          <span>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd"
+                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                clip-rule="evenodd" />
+            </svg>
+            Pause anytime
+          </span>
+          <span>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd"
+                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                clip-rule="evenodd" />
+            </svg>
+            48-hour delivery
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section id="benefits" class="section section-light">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <h2>Why teams choose Web Essentials</h2>
+        <p class="paragraph-body" style="margin: 1.5rem auto 0;">Get the power of a dedicated web team without the
+          overhead, hiring hassles, or long-term commitments.</p>
+      </div>
+
+      <div class="benefits-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z">
+              </path>
+            </svg>
+          </div>
+          <h3>Lightning Fast</h3>
+          <p>Most requests delivered within 48 hours. No more waiting weeks for simple updates.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15">
+              </path>
+            </svg>
+          </div>
+          <h3>Unlimited Revisions</h3>
+          <p>Iterate until it's perfect. We'll revise your work as many times as needed.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
+              </path>
+            </svg>
+          </div>
+          <h3>Predictable Costs</h3>
+          <p>One flat fee. No hourly rates, no surprise invoices. Budget with confidence.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+          </div>
+          <h3>Consistent Ownership</h3>
+          <p>No more fragmented responsibility. Your website gets the dedicated attention it deserves.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z">
+              </path>
+            </svg>
+          </div>
+          <h3>Dedicated Team</h3>
+          <p>Your own web team who understands your brand and business goals.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M10 9v6m4-6v6m7-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+            </svg>
+          </div>
+          <h3>Pause Anytime</h3>
+          <p>Need a break? Pause your subscription and resume when you're ready. No penalties.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how-it-works" class="section section-white">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <h2>Simple process, powerful results</h2>
+        <p class="paragraph-body" style="margin: 1.5rem auto 0;">From request to delivery in three easy steps</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-number">01</div>
+          <h3>Subscribe</h3>
+          <p>Get instant access to your project board. Add requests immediately—no onboarding calls required.</p>
+          <ul class="step-list">
+            <li><span>→</span> Instant setup</li>
+            <li><span>→</span> No onboarding calls</li>
+            <li><span>→</span> Start in minutes</li>
+          </ul>
+        </div>
+
+        <div class="step">
+          <div class="step-number">02</div>
+          <h3>Request</h3>
+          <p>Add unlimited requests to your queue. We work on them one at a time, ensuring quality.</p>
+          <ul class="step-list">
+            <li><span>→</span> Unlimited requests</li>
+            <li><span>→</span> Clear priorities</li>
+            <li><span>→</span> Real-time updates</li>
+          </ul>
+        </div>
+
+        <div class="step">
+          <div class="step-number">03</div>
+          <h3>Receive</h3>
+          <p>Get completed work in ~48 hours. Request revisions until you're 100% satisfied.</p>
+          <ul class="step-list">
+            <li><span>→</span> Fast turnaround</li>
+            <li><span>→</span> Unlimited revisions</li>
+            <li><span>→</span> Production-ready</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What's Included -->
+  <section class="section section-light">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <h2>Everything you need</h2>
+        <p class="paragraph-body" style="margin: 1.5rem auto 0;">One subscription covers all your operational web needs
+        </p>
+      </div>
+
+      <div class="included-grid">
+        <div class="included-column">
+          <h3>Content & Updates</h3>
+          <ul class="included-list">
+            <li>
+              <svg width="24" height="24" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                  clip-rule="evenodd" />
+              </svg>
+              <div>
+                <div class="item-title">Content Updates</div>
+                <div class="item-desc">Copy changes, image swaps, and page edits</div>
+              </div>
+            </li>
+            <li>
+              <svg width="24" height="24" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                  clip-rule="evenodd" />
+              </svg>
+              <div>
+                <div class="item-title">New Landing Pages</div>
+                <div class="item-desc">Campaign pages, product pages, and offers</div>
+              </div>
+            </li>
+            <li>
+              <svg width="24" height="24" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                  clip-rule="evenodd" />
+              </svg>
+              <div>
+                <div class="item-title">CMS Management</div>
+                <div class="item-desc">Blog posts, collections, and dynamic content</div>
+              </div>
+            </li>
+            <li>
+              <svg width="24" height="24" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                  clip-rule="evenodd" />
+              </svg>
+              <div>
+                <div class="item-title">Bug Fixes</div>
+                <div class="item-desc">Troubleshooting and issue resolution</div>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="included-column">
+          <h3>Site Health & Performance</h3>
+          <ul class="included-list">
+            <li>
+              <svg width="24" height="24" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                  clip-rule="evenodd" />
+              </svg>
+              <div>
+                <div class="item-title">Performance Optimization</div>
+                <div class="item-desc">Speed improvements and best practices</div>
+              </div>
+            </li>
+            <li>
+              <svg width="24" height="24" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                  clip-rule="evenodd" />
+              </svg>
+              <div>
+                <div class="item-title">SEO Improvements</div>
+                <div class="item-desc">Meta tags, structure, and technical SEO</div>
+              </div>
+            </li>
+            <li>
+              <svg width="24" height="24" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                  clip-rule="evenodd" />
+              </svg>
+              <div>
+                <div class="item-title">Broken Link Fixes</div>
+                <div class="item-desc">Identify and repair broken links and 404s</div>
+              </div>
+            </li>
+            <li>
+              <svg width="24" height="24" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                  clip-rule="evenodd" />
+              </svg>
+              <div>
+                <div class="item-title">Integrations</div>
+                <div class="item-desc">Third-party tools and API connections</div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="section section-white">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <h2>Simple, transparent pricing</h2>
+        <p class="paragraph-body" style="margin: 1.5rem auto 0;">One plan, unlimited possibilities</p>
+      </div>
+
+      <div class="pricing-card">
+        <h3>Web Essentials</h3>
+        <div class="pricing-amount">
+          <span class="amount">$2,500</span>
+          <span class="period">/month</span>
+        </div>
+        <p class="pricing-description">Operational web support for teams that move fast</p>
+
+        <div class="pricing-features">
+          <div class="pricing-feature">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd"
+                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                clip-rule="evenodd" />
+            </svg>
+            <span>Unlimited requests</span>
+          </div>
+          <div class="pricing-feature">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd"
+                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                clip-rule="evenodd" />
+            </svg>
+            <span>Unlimited revisions</span>
+          </div>
+          <div class="pricing-feature">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd"
+                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                clip-rule="evenodd" />
+            </svg>
+            <span>48-hour delivery</span>
+          </div>
+          <div class="pricing-feature">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd"
+                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                clip-rule="evenodd" />
+            </svg>
+            <span>Dedicated team</span>
+          </div>
+          <div class="pricing-feature">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd"
+                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                clip-rule="evenodd" />
+            </svg>
+            <span>Pause anytime</span>
+          </div>
+          <div class="pricing-feature">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd"
+                d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                clip-rule="evenodd" />
+            </svg>
+            <span>Cancel anytime</span>
+          </div>
+        </div>
+
+        <a href="/signup" class="pricing-cta">Book an Intro Call</a>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="section section-light">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <h2>Frequently asked questions</h2>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>Why wouldn't I just hire a full-time developer?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>A senior developer costs $80k+ per year, plus benefits, equipment, and overhead. With Web Essentials, you
+              get a full team for a fraction of the cost, with the flexibility to pause or cancel anytime. No hiring, no
+              HR, no hassle.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>How fast will I receive my work?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Most requests are completed within 48 hours. More complex requests may take longer, but we'll always keep
+              you updated on progress and timelines. Simple updates often ship same-day.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>What if I don't like the implementation?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>No problem! We'll continue to revise the work until you're 100% satisfied. Unlimited revisions are
+              included in your subscription at no extra cost.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>How does the pause feature work?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>You can pause your subscription at any time. Your billing cycle will be paused, and you can resume
+              whenever you're ready. Your unused time will be waiting for you when you return.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>What types of requests can I make?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Anything web-related: content updates, new landing pages, CMS changes, bug fixes, performance
+              optimization, SEO improvements, integrations, and more. If it lives on your website, we can handle it.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" onclick="toggleFaq(this)">
+            <span>How many requests can I have at once?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>You can add as many requests to your queue as you'd like. We work on them one at a time to ensure quality
+              and attention to detail. You can prioritize and reorder your queue anytime.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="section section-white final-cta">
+    <div class="container">
+      <h2>You don't need a redesign.<br>You need operational web support.</h2>
+      <p class="paragraph-body">Consistent updates. Clean execution. No drama.</p>
+      <div class="cta-buttons">
+        <a href="/signup" class="btn btn-primary">Book an Intro Call</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h2><strong>Axes</strong> Agency</h2>
+          <p>Operational web support for teams that move fast.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#pricing">Pricing</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#benefits">Benefits</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="https://www.axesagency.com/about">About</a>
+          <a href="https://www.axesagency.com/work">Work</a>
+          <a href="https://www.axesagency.com/contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="https://www.axesagency.com/privacy-policy">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2025 Axes Agency LLC, all rights reserved
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleFaq(button) {
+      const item = button.parentElement;
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    }
+  </script>
+</body>
+
+</html>
